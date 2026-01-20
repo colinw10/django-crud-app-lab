@@ -1,0 +1,13 @@
+<h1>{{ movie.title }}</h1>
+<p>Year: {{ movie.year }}</p>
+<p>Genre: {{ movie.genre }}</p>
+<p>Watched: {{ movie.watched }}</p>
+
+<p>
+  <a href="/movies/{{ movie.id }}/update/">Edit</a>
+  |
+  <a href="/movies/{{ movie.id }}/delete/">Delete</a>
+</p>
+
+<p><a href="/movies/">Back to Movies</a></p>
+

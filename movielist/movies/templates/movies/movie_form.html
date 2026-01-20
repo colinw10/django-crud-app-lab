@@ -1,0 +1,15 @@
+<h1>
+  {% if object %}
+    Edit {{ object.title }}
+  {% else %}
+    Add Movie
+  {% endif %}
+</h1>
+
+<form method="POST">
+  {% csrf_token %}
+  {{ form.as_p }}
+  <button type="submit">Submit</button>
+</form>
+
+<p><a href="/movies/">Back to Movies</a></p>
